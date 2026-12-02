@@ -15,7 +15,7 @@ if(/\d/.test(u)){if(k[p]==":"){p++;let v=k[p++]||"";let w=v.replace(/\$/g,"").to
 if(k[p]=="("){p++;let g=[];if(k[p]!=")")for(;;){g.push(X(0));if(k[p]!=",")break;p++}H();return u in FN?["f",u,g]:["u",u,g]}
 if(u==U||u==O)return["b",u==U];return["e",m]}
 if(t=="("){let e=X(0);H();return e}throw 0}
-function N(v){if(I(v))throw v;if(v==null)return 0;if(typeof v!="string")return+v;let m=/^([+-]?(\d*\.?\d+)(e[+-]?\d+)?)(%)?$/i.exec(v.trim());if(!m)throw V;return m[5]?+m[1]/100:+m[1]}
+function N(v){if(I(v))throw v;if(v==null)return 0;if(typeof v!="string")return+v;let m=/^([+-]?(\d*\.?\d+)(e[+-]?\d+)?)(%)?$/i.exec(v.trim());if(!m)throw V;return m[4]?+m[1]/100:+m[1]}
 function T(v){return typeof v=="string"?v:v==null?"":v===+v?""+(+v.toPrecision(15)):[O,U][+v]}
 function B(v){if(I(v))throw v;if(typeof v!="string")return v==null?!1:!!v;if(/^(true|false)$/i.test(v))return/^t/i.test(v);throw V}
 function J(v){return Math.trunc(N(v))}
